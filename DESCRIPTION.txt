@@ -1,0 +1,3 @@
+UiPath RPA: supplier travel request emails to purchase requisitions. Dispatcher validates and queues work, a REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.
+
+Topics: uipath rpa reframework orchestrator automation dispatcher-performer queue
