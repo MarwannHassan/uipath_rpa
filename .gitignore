@@ -1,0 +1,62 @@
+# ==========================================
+# UiPath Studio - Generated and Local Files
+# ==========================================
+
+**/.local/
+**/.objects/
+**/.settings/
+**/.tmh/
+**/bin/
+**/obj/
+
+# ==========================================
+# Temporary and Build Files
+# ==========================================
+
+*.tmp
+*.cache
+*.swp
+*.swo
+*.pdb
+*:Zone.Identifier
+
+# ==========================================
+# Windows Temporary Files
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Credentials and Sensitive Files
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# Original Business Data
+# Keep raw data out of the public repository.
+# Sanitized synthetic samples will be maintained
+# in a separate sample-data directory.
+# ==========================================
+
+# Dispatcher data
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Data/Config.xlsx
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Data/Input/
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Data/Mapping Files/
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Data/Output/
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Data/Temp/
+/Travel_Automation_BARQ_project/TravelAutomation_Dispatcher/Documentation/
+
+# Performer data
+/Travel_Automation_BARQ_project/TravelAutomation_Performer/Data/Config.xlsx
+/Travel_Automation_BARQ_project/TravelAutomation_Performer/Data/Input/
+/Travel_Automation_BARQ_project/TravelAutomation_BARQ_project/TravelAutomation_Performer/Data/Output/
+/Travel_Automation_BARQ_project/TravelAutomation_Performer/Data/Temp/
